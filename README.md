@@ -8,7 +8,7 @@ This guide is split into two parts, with a strong focus on the **free how‑to t
 
 - **Part 1 (≈80%) – 100% free, manual scraping approach (teaching first)** using `requests + BeautifulSoup + lxml + pandas`.  
   We build a script that can fetch **title, rating, price, image URL, description**, and multiple products from listing pages, then export them to CSV.
-- **Part 2 (≈20%) – Optional easier approach with [Thordata](https://www.thordata.com/?ls=github&lk=flora-thordata)** using [Thordata’s Web Scraper API](https://www.thordata.com/products/web-scraper?op=flora&from=github) & Python SDK, where IP rotation, retries, and HTML parsing are handled in the cloud and you receive clean JSON.
+- **Part 2 (≈20%) – Optional easier approach with [Thordata](https://www.thordata.com/?ls=github&lk=thordata)** using [Thordata’s Web Scraper API](https://www.thordata.com/products/web-scraper?op=flora&from=github) & Python SDK, where IP rotation, retries, and HTML parsing are handled in the cloud and you receive clean JSON.
 
 If you just want the final full script, jump to:
 
